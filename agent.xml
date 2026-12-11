@@ -3,5 +3,28 @@
   <component name="AgentCommitMessageAgent"><![CDATA[{}]]></component>
   <component name="AgentGeneral">{}</component>
   <component name="AgentSessionPresetState">{}</component>
-  <component name="AgentSessionProviderSettings">{}</component>
+  <component name="AgentSessionProviderSettings"><![CDATA[{
+  "agentEnablementOverridesBySource": {
+    "managed:claude": false,
+    "discovered:claude": true,
+    "custom:claude": false,
+    "managed:junie": false,
+    "discovered:junie": false,
+    "custom:junie": false,
+    "managed:github-copilot": false,
+    "discovered:github-copilot": false,
+    "custom:github-copilot": false,
+    "managed:codex": false,
+    "discovered:codex": false,
+    "custom:codex": false
+  },
+  "agentLaunchPreferences": {
+    "claude": {
+      "interactionSurfaceId": "terminal"
+    }
+  },
+  "lastEnabledEntryKindByAgentId": {
+    "claude": "DISCOVERED"
+  }
+}]]></component>
 </application>
