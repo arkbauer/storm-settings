@@ -1,5 +1,8 @@
 <application>
   <component name="AirOnboardingSettings"><![CDATA[{
+  "shownShortcutTakeoverNotices": {
+    "AGENT_SESSIONS_NUMBER_SHORTCUT": 1796979983049
+  },
   "claudeSubscriptionTerminalNotice": "PENDING"
 }]]></component>
 </application>
