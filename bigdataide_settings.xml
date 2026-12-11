@@ -36,7 +36,7 @@
               <entry key="useCustomEndpoint" value="rO0ABXNyABFqYXZhLmxhbmcuQm9vbGVhbs0gcoDVnPruAgABWgAFdmFsdWV4cAE=" />
             </map>
           </option>
-          <option name="fqn" value="org.com.jetbrains.bigdatatools.aws.s3.S3ConnectionData" />
+          <option name="fqn" value="com.intellij.bigdatatools.hdfs.aws.s3.S3ConnectionData" />
           <option name="groupId" value="S3ConnectionGroup" />
           <option name="innerId" value="AWS S3@S3ConnectionGroup@7948208263591364498" />
           <option name="name" value="tr-tools" />
@@ -75,7 +75,7 @@
               <entry key="useCustomEndpoint" value="rO0ABXNyABFqYXZhLmxhbmcuQm9vbGVhbs0gcoDVnPruAgABWgAFdmFsdWV4cAE=" />
             </map>
           </option>
-          <option name="fqn" value="org.com.jetbrains.bigdatatools.aws.s3.S3ConnectionData" />
+          <option name="fqn" value="com.intellij.bigdatatools.hdfs.aws.s3.S3ConnectionData" />
           <option name="groupId" value="S3ConnectionGroup" />
           <option name="innerId" value="AWS S3@S3ConnectionGroup@-3651434927451157485" />
           <option name="name" value="tr-prod" />
@@ -114,7 +114,7 @@
               <entry key="useCustomEndpoint" value="rO0ABXNyABFqYXZhLmxhbmcuQm9vbGVhbs0gcoDVnPruAgABWgAFdmFsdWV4cAE=" />
             </map>
           </option>
-          <option name="fqn" value="org.com.jetbrains.bigdatatools.aws.s3.S3ConnectionData" />
+          <option name="fqn" value="com.intellij.bigdatatools.hdfs.aws.s3.S3ConnectionData" />
           <option name="groupId" value="S3ConnectionGroup" />
           <option name="innerId" value="AWS S3@S3ConnectionGroup@-7579816367308283365" />
           <option name="name" value="tr-sdb" />
@@ -153,7 +153,7 @@
               <entry key="useCustomEndpoint" value="rO0ABXNyABFqYXZhLmxhbmcuQm9vbGVhbs0gcoDVnPruAgABWgAFdmFsdWV4cAE=" />
             </map>
           </option>
-          <option name="fqn" value="org.com.jetbrains.bigdatatools.aws.s3.S3ConnectionData" />
+          <option name="fqn" value="com.intellij.bigdatatools.hdfs.aws.s3.S3ConnectionData" />
           <option name="groupId" value="S3ConnectionGroup" />
           <option name="innerId" value="tr-dev@S3ConnectionGroup@2825444173195526622" />
           <option name="name" value="tr-misc" />
