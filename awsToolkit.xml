@@ -2,6 +2,10 @@
   <component name="cfnNodePromptState">
     <option name="lastPromptTime" value="1796657063843" />
   </component>
+  <component name="cfnTelemetryPromptState">
+    <option name="hasResponded" value="true" />
+    <option name="lastPromptDate" value="1796974129287" />
+  </component>
   <component name="toolkit">
     <option name="QMigrationNotificationShownOnce" value="true" />
     <option name="autoUpdateFeatureNotificationShownOnce" value="true" />
