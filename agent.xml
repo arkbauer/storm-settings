@@ -1,30 +1,33 @@
 <application>
-  <component name="AgentCommitMessage"><![CDATA[{}]]></component>
-  <component name="AgentCommitMessageAgent"><![CDATA[{}]]></component>
+  <component name="AgentCommitMessage">{}</component>
+  <component name="AgentCommitMessageAgent">{}</component>
   <component name="AgentGeneral">{}</component>
-  <component name="AgentSessionPresetState">{}</component>
-  <component name="AgentSessionProviderSettings"><![CDATA[{
-  "agentEnablementOverridesBySource": {
-    "managed:claude": false,
-    "discovered:claude": true,
-    "custom:claude": false,
-    "managed:junie": false,
-    "discovered:junie": false,
-    "custom:junie": false,
-    "managed:github-copilot": false,
-    "discovered:github-copilot": false,
-    "custom:github-copilot": false,
-    "managed:codex": false,
-    "discovered:codex": false,
-    "custom:codex": false
+  <component name="AgentSessionPresetState"><![CDATA[{
+  "schemaVersion": 1
+}]]></component>
+  <component name="AgentSessionProviderSettings">{
+  &quot;agentEnablementOverridesBySource&quot;: {
+    &quot;managed:claude&quot;: false,
+    &quot;discovered:claude&quot;: true,
+    &quot;custom:claude&quot;: false,
+    &quot;managed:junie&quot;: false,
+    &quot;discovered:junie&quot;: false,
+    &quot;custom:junie&quot;: false,
+    &quot;managed:github-copilot&quot;: false,
+    &quot;discovered:github-copilot&quot;: false,
+    &quot;custom:github-copilot&quot;: false,
+    &quot;managed:codex&quot;: false,
+    &quot;discovered:codex&quot;: false,
+    &quot;custom:codex&quot;: false
   },
-  "agentLaunchPreferences": {
-    "claude": {
-      "interactionSurfaceId": "terminal"
+  &quot;agentLaunchPreferences&quot;: {
+    &quot;claude&quot;: {
+      &quot;interactionSurfaceId&quot;: &quot;terminal&quot;
     }
   },
-  "lastEnabledEntryKindByAgentId": {
-    "claude": "DISCOVERED"
+  &quot;lastEnabledEntryKindByAgentId&quot;: {
+    &quot;claude&quot;: &quot;DISCOVERED&quot;
   }
-}]]></component>
+}</component>
+  <component name="AirCopilotSettings"><![CDATA[{}]]></component>
 </application>
