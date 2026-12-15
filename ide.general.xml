@@ -11,5 +11,6 @@
     <entry key="ide.show.plugin.suggestions.on.open" value="false" source="SYSTEM" />
     <entry key="moved.to.new.ui" value="true" source="SYSTEM" />
     <entry key="platform.experiment.cloud.enabled" value="true" source="MANAGER" />
+    <entry key="air.cloud.promo.enabled" value="true" source="MANAGER" />
   </component>
 </application>
