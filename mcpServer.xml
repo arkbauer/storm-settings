@@ -3,6 +3,6 @@
     <option name="consent" value="GRANTED" />
     <option name="enableBraveMode" value="true" />
     <option name="enableMcpServer" value="true" />
-    <option name="mcpServerPort" value="64510" />
+    <option name="mcpServerPort" value="64663" />
   </component>
 </application>
